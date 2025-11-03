@@ -1,0 +1,130 @@
+/* === General Reset & Body === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #242222;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    color: white;
+}
+
+/* === Headings & Labels === */
+body > h1 {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+label {
+    color: white;
+    font-size: medium;
+}
+
+/* === Forms === */
+#tier-form,
+#image-form {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+#image-form{
+    margin-top: 1rem;
+}
+
+#tier,
+#image-item {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+button {
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #ff784e;
+}
+
+/* === Tier List Section === */
+.tier-list {
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    background-color: #2e2d2d;
+    height: 102px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+}
+
+/* === Tier Heading === */
+.heading-container {
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.heading {
+    color: white;
+    font-size: large;
+    background-color: orangered;
+    font-weight: medium;
+    width: 150px; /* controls width of colored block */
+    height: 100%; /* ensures it fills tier height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px 0 0 10px;
+    text-transform: uppercase;
+}
+
+/* === Items inside each tier === */
+.tier-list-items {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* === Non-tier items === */
+#non-tier-section {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+/* === Item Containers === */
+.item-container {
+    width: 100px;
+    height: 100px;
+    background-color: #3a3a3a;
+    overflow: hidden;
+    cursor: grab;
+    transition: transform 0.2s ease;
+}
+
+.item-container:hover {
+    transform: scale(1.05);
+}
+
+.item-container > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
